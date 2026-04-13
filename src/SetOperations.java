@@ -89,6 +89,5 @@ public class SetOperations {
         fruitsSet2Copy.removeAll(fruitsSet);
         System.out.println("The unique elements to the second set are: " + fruitsSet2Copy); //Will print Cherry and Date because of fruitsSet1 not having these specific elements.
 
-
     }
 }
